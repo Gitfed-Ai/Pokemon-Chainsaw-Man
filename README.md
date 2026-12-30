@@ -15,11 +15,15 @@ Pokémon Chainsaw Man is route stop 10 in Pokemon MuseAi Community by Git-FED. N
 
 ![Pokémon Chainsaw Man cover](assets/cover.svg)
 
+## Gallery
+
+![Pokémon Chainsaw Man gallery card](assets/gallery.svg)
+
 Patch-only when available. Bring your own clean game copy. No ROM is hosted or included in this repository.
 
 ## Cover
 
-The README cover above is the supplied start-screen/cover image for this game, committed in `assets/cover.jpg` with a text SVG wrapper at `assets/cover.svg` for connector pushes.
+The README cover above is the supplied start-screen/cover image for this game, committed as a text SVG wrapper at `assets/cover.svg` for connector pushes.
 
 ## Workflow
 
